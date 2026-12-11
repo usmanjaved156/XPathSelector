@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="XPath Selector Pro Logo">
+  <rect width="512" height="512" fill="#2E2E2E"/>
+  <rect x="16" y="16" width="480" height="480" fill="#111111"/>
+  <rect x="44" y="44" width="424" height="424" fill="none" stroke="#242424" stroke-width="2"/>
+
+  <!-- Subtle precision crosshair ticks -->
+  <line x1="256" y1="44" x2="256" y2="76" stroke="#3A3A3A" stroke-width="4"/>
+  <line x1="256" y1="436" x2="256" y2="468" stroke="#3A3A3A" stroke-width="4"/>
+  <line x1="44" y1="256" x2="76" y2="256" stroke="#3A3A3A" stroke-width="4"/>
+  <line x1="436" y1="256" x2="468" y2="256" stroke="#3A3A3A" stroke-width="4"/>
+
+  <!-- Four Bone-White Viewfinder Corner Brackets -->
+  <!-- Top-Left -->
+  <path d="M96 96 H204 V136 H136 V204 H96 Z" fill="#EAE8E3"/>
+  <!-- Top-Right -->
+  <path d="M308 96 H416 V204 H376 V136 H308 Z" fill="#EAE8E3"/>
+  <!-- Bottom-Left -->
+  <path d="M96 308 H136 V376 H204 V416 H96 Z" fill="#EAE8E3"/>
+  <!-- Bottom-Right -->
+  <path d="M376 308 H416 V416 H308 V376 H376 Z" fill="#EAE8E3"/>
+
+  <!-- Center Vermilion Target Square -->
+  <rect x="196" y="196" width="120" height="120" fill="#FF5A26"/>
+</svg>

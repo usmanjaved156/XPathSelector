@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Embedded Payment Frame</title>
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body class="demo-frame-body">
+  <div class="frame-widget" data-testid="iframe-payment-box">
+    <div class="frame-header">
+      <span class="tag-amber">SAME-ORIGIN &lt;IFRAME&gt;</span>
+      <span class="frame-sub">DEMO-FRAME.HTML</span>
+    </div>
+    <label for="frameCardInput" class="frame-label">VOUCHER / PROMO CODE</label>
+    <div class="frame-row">
+      <input
+        type="text"
+        id="frameCardInput"
+        name="voucherCode"
+        class="frame-input"
+        placeholder="QA-PRO-2026"
+      >
+      <button type="button" data-testid="apply-voucher-btn" class="btn-outline frame-btn">
+        APPLY ↗
+      </button>
+    </div>
+  </div>
+
+  <script src="../content/locatorEngine.js"></script>
+  <script src="../content/content.js"></script>
+</body>
+</html>

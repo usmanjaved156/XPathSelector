@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XPath Selector Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-shell">
+    <!-- Top Editorial Navigation Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-sq" aria-hidden="true"></span>
+        <span class="brand-name">XPATH SELECTOR PRO</span>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="openGuideBtn" class="btn-outline-xs" title="Open Guide &amp; Live Playground">
+          GUIDE ↗
+        </button>
+        <button type="button" id="themeToggleBtn" class="btn-theme-toggle" title="Light / Dark">
+          ☀ BRIGHT
+        </button>
+      </div>
+    </header>
+
+    <div class="popup-body">
+      <!-- Status Strip (Resume Banner Style) -->
+      <div class="status-strip">
+        <span id="statusSquare" class="status-sq"></span>
+        <span id="statusBannerText">READY • SELENIUM &amp; PLAYWRIGHT • MV3</span>
+      </div>
+
+      <!-- Primary Action CTA -->
+      <section class="cta-block">
+        <button type="button" id="toggleInspectorBtn" class="inspector-cta">
+          <span id="inspectorBtnLabel">START INSPECTOR MODE</span>
+          <kbd id="shortcutBadge" class="cta-kbd">ALT+SHIFT+X</kbd>
+        </button>
+        <div id="restrictedNotice" class="restricted-notice" hidden>
+          INTERNAL BROWSER TAB DETECTED. OPEN ANY WEBSITE OR CLICK <strong>GUIDE ↗</strong> TO PRACTICE LIVE.
+        </div>
+      </section>
+
+      <!-- Framework Selector -->
+      <section class="grid-panel">
+        <div class="panel-head">
+          <label for="frameworkSelect" class="mono-label">AUTOMATION FRAMEWORK</label>
+          <span id="saveStatus" class="sync-pill">SYNCED ✓</span>
+        </div>
+        <select id="frameworkSelect" class="editorial-select">
+          <option value="raw">RAW LOCATOR ONLY</option>
+          <option value="playwright-ts">PLAYWRIGHT (TYPESCRIPT / JS)</option>
+          <option value="playwright-py">PLAYWRIGHT (PYTHON)</option>
+          <option value="selenium-py">SELENIUM (PYTHON)</option>
+          <option value="selenium-java">SELENIUM (JAVA)</option>
+        </select>
+      </section>
+
+      <!-- Live XPath / CSS Verifier -->
+      <section class="grid-panel">
+        <div class="panel-head">
+          <label for="liveQueryInput" class="mono-label">LIVE XPATH / CSS VERIFIER</label>
+          <span id="queryMatchBadge" class="match-tag" hidden>0</span>
+        </div>
+        <div class="verifier-row">
+          <input
+            type="text"
+            id="liveQueryInput"
+            class="editorial-input"
+            placeholder="//button or [data-testid='...']"
+            spellcheck="false"
+          >
+          <button type="button" id="flashQueryBtn" class="btn-outline-xs" title="Highlight match on active page">
+            LOCATE
+          </button>
+        </div>
+      </section>
+
+      <!-- Smart Engine Options -->
+      <section class="grid-panel">
+        <div class="mono-label">SMART ENGINE RULES</div>
+
+        <label class="rule-row" for="ignoreDynamicIdsToggle">
+          <div class="rule-text">
+            <span class="rule-title">Ignore Dynamic IDs</span>
+            <span class="rule-sub">Skip volatile hashes, UUIDs &amp; numeric IDs</span>
+          </div>
+          <input type="checkbox" id="ignoreDynamicIdsToggle" class="rule-checkbox" checked>
+          <span class="rule-switch"></span>
+        </label>
+
+        <label class="rule-row" for="autoCloseToggle">
+          <div class="rule-text">
+            <span class="rule-title">Auto-Close After Copy</span>
+            <span class="rule-sub">Exit inspector overlay immediately on copy</span>
+          </div>
+          <input type="checkbox" id="autoCloseToggle" class="rule-checkbox" checked>
+          <span class="rule-switch"></span>
+        </label>
+
+        <div class="attr-box">
+          <label for="customAttrsInput" class="attr-label">CUSTOM ATTRIBUTE PRIORITY</label>
+          <input
+            type="text"
+            id="customAttrsInput"
+            class="editorial-input"
+            placeholder="data-testid, data-cy, data-qa, data-test"
+            spellcheck="false"
+          >
+        </div>
+      </section>
+
+      <!-- Recent Locator History -->
+      <section class="grid-panel history-panel">
+        <div class="panel-head">
+          <span class="mono-label">RECENT LOCATORS (<span id="historyCount">0</span>/10)</span>
+          <div class="history-head-actions">
+            <button type="button" id="exportHistoryBtn" class="text-action-btn" hidden title="Copy all recent locators as snippet block">
+              EXPORT
+            </button>
+            <button type="button" id="clearHistoryBtn" class="text-action-btn is-danger" hidden>
+              CLEAR
+            </button>
+          </div>
+        </div>
+        <div id="historyList" class="history-list">
+          <div class="empty-state">NO LOCATORS RECORDED YET. PRESS <kbd>ALT+SHIFT+X</kbd> OR RIGHT-CLICK ANY ELEMENT.</div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XPath Selector Pro — Editorial Guide &amp; QA Playground</title>
+  <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+  <!-- Top Editorial Navbar (Resume Header Style) -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <span class="brand-sq" aria-hidden="true"></span>
+        <span class="nav-title">XPATH SELECTOR PRO</span>
+      </div>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary sections">
+          <a href="#quick-start">QUICK-START</a>
+          <a href="#framework-setup">SETUP</a>
+          <a href="#playground">QA-PLAYGROUND</a>
+          <a href="#reference">MANUAL</a>
+        </nav>
+        <span class="nav-box-meta">MV3 | CH88+</span>
+        <button type="button" id="welcomeThemeBtn" class="btn-bright-toggle" title="Light / Dark">
+          ☀ BRIGHT
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- =========================================================
+         SECTION 1: RESUME-STYLE EDITORIAL HERO & QUICK START
+         ========================================================= -->
+    <section id="quick-start" class="section-block">
+      <!-- Bordered Status Banner -->
+      <div class="editorial-status-banner">
+        <span class="green-sq" aria-hidden="true"></span>
+        <span>
+          ZERO-DEPENDENCY MANIFEST V3 ENGINE • SELENIUM &amp; PLAYWRIGHT READY (SHADOW DOM, IFRAME &amp; DYNAMIC ID SKIPPING) • 100% LOCAL EXECUTION • READY: IMMEDIATELY
+        </span>
+      </div>
+
+      <!-- Massive Condensed Brutalist Display Title -->
+      <h1 class="display-hero">
+        XPATH SELECTOR<br>
+        PRO ENGINE
+      </h1>
+
+      <!-- Two-Column Editorial Split -->
+      <div class="editorial-split">
+        <div class="split-left">
+          <span class="bone-tag">SELENIUM • PLAYWRIGHT • XPATH 1.0 • CSS</span>
+          <h2 class="editorial-role">
+            Production-Grade QA Locator Inspector | Real-Time Uniqueness Verification (Playwright, Selenium, CI/CD) | Shadow DOM &amp; Multi-Frame Testing
+          </h2>
+        </div>
+
+        <div class="split-right">
+          <p class="editorial-bio">
+            Engineered for Software QA and Test Automation teams requiring deterministic, zero-flake element locators.
+            Use <strong>Mode 1: Inspector Mode</strong> (<kbd class="js-shortcut-label">Alt+Shift+X</kbd>) to hover elements with live match badges,
+            freeze disappearing menus with <kbd>F</kbd>, and copy framework-ready code — or use <strong>Mode 2: Right-Click Context Menu</strong>
+            on any element for instant clipboard output.
+          </p>
+          <div class="editorial-cta-row">
+            <button type="button" id="heroLaunchBtn" class="btn-bone">
+              LAUNCH INSPECTOR
+            </button>
+            <a href="#playground" class="btn-outline">SANDBOX ↘</a>
+            <a href="#framework-setup" class="btn-outline">FRAMEWORK ↘</a>
+            <a href="#reference" class="btn-outline">MANUAL ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Column Hairline Metrics Grid -->
+      <div class="metrics-strip">
+        <div class="metric-cell">
+          <span class="metric-val">5</span>
+          <span class="metric-lbl">AUTOMATION OUTPUT MODES</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-val">&lt;1ms</span>
+          <span class="metric-lbl">WEAKMAP HOVER RESPONSE</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-val">0KB</span>
+          <span class="metric-lbl">IDLE LISTENER FOOTPRINT</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-val">88+</span>
+          <span class="metric-lbl">CHROME MV3 COMPATIBILITY</span>
+        </div>
+      </div>
+
+      <!-- Live Framework Setup & Keyboard Shortcuts Grid -->
+      <div id="framework-setup" class="setup-grid">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">01 / LIVE CONFIGURATION</span>
+              <h3>SELECT YOUR AUTOMATION FRAMEWORK</h3>
+            </div>
+            <span id="welcomeSyncBadge" class="tag-green">SYNCED LIVE</span>
+          </div>
+
+          <div id="frameworkOptionGrid" class="fw-grid" role="radiogroup" aria-label="Automation Framework">
+            <button type="button" class="fw-option is-selected" data-fw="raw">
+              <span class="fw-name">RAW LOCATOR</span>
+              <span class="fw-desc">Pure XPath / CSS</span>
+            </button>
+            <button type="button" class="fw-option" data-fw="playwright-ts">
+              <span class="fw-name">PLAYWRIGHT TS/JS</span>
+              <span class="fw-desc">page.getByRole(...)</span>
+            </button>
+            <button type="button" class="fw-option" data-fw="playwright-py">
+              <span class="fw-name">PLAYWRIGHT PYTHON</span>
+              <span class="fw-desc">page.get_by_role(...)</span>
+            </button>
+            <button type="button" class="fw-option" data-fw="selenium-py">
+              <span class="fw-name">SELENIUM PYTHON</span>
+              <span class="fw-desc">driver.find_element</span>
+            </button>
+            <button type="button" class="fw-option" data-fw="selenium-java">
+              <span class="fw-name">SELENIUM JAVA</span>
+              <span class="fw-desc">driver.findElement</span>
+            </button>
+          </div>
+
+          <div class="live-format-box">
+            <span class="format-label">OUTPUT PREVIEW:</span>
+            <code id="frameworkPreviewCode" class="format-code">//button[@data-testid='submit-order']</code>
+          </div>
+        </div>
+
+        <div class="panel">
+          <span class="eyebrow">02 / KEYBOARD MATRIX</span>
+          <h3>SHORTCUTS CHEAT SHEET</h3>
+          <p class="panel-sub">Single-key commands run exclusively while Inspector Mode is active.</p>
+          <ul class="shortcut-list">
+            <li>
+              <kbd class="js-shortcut-label">Alt+Shift+X</kbd>
+              <span>Toggle Inspector Mode ON / OFF</span>
+            </li>
+            <li>
+              <kbd>R</kbd>
+              <span>Copy <strong>Smart Relative XPath</strong></span>
+            </li>
+            <li>
+              <kbd>A</kbd>
+              <span>Copy <strong>Absolute XPath</strong></span>
+            </li>
+            <li>
+              <kbd>P</kbd>
+              <span>Copy <strong>Playwright / CSS Smart Locator</strong></span>
+            </li>
+            <li>
+              <kbd>F</kbd>
+              <span><strong>Freeze / Unfreeze</strong> hovered target</span>
+            </li>
+            <li>
+              <kbd>Esc</kbd>
+              <span>Close card &amp; exit Inspector Mode</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: INTERACTIVE LIVE PRACTICE PLAYGROUND
+         ========================================================= -->
+    <section id="playground" class="section-block">
+      <div class="playground-banner">
+        <div>
+          <span class="eyebrow">03 / HANDS-ON SANDBOX</span>
+          <h2 class="section-title">INTERACTIVE LIVE PRACTICE PLAYGROUND</h2>
+          <p class="panel-sub">Activate Inspector Mode right inside this tab and complete the 4 QA automation challenges below.</p>
+        </div>
+        <button type="button" id="launchPlaygroundInspectorBtn" class="btn-bone btn-inspector-toggle">
+          <span id="playgroundStatusDot" class="status-dot"></span>
+          <span id="launchBtnText">LAUNCH INSPECTOR MODE HERE</span>
+          <kbd class="js-shortcut-label btn-kbd">ALT+SHIFT+X</kbd>
+        </button>
+      </div>
+
+      <div class="challenges-grid">
+        <!-- Challenge 1 -->
+        <article class="panel challenge-card">
+          <div class="challenge-head">
+            <span class="challenge-step">CHALLENGE 01</span>
+            <span class="bone-tag-sm">DYNAMIC ID SKIPPING</span>
+          </div>
+          <h3>Smart Relative XPath &amp; Volatile IDs</h3>
+          <p class="challenge-tip">
+            Inspect the email input (<code>data-testid</code>) and Sign In button. Notice how the engine automatically rejects volatile <code>id="<span id="dynamicIdDisplay">mui-849201</span>"</code>.
+          </p>
+
+          <form id="sandboxLoginForm" class="sandbox-box" autocomplete="off">
+            <div class="form-row">
+              <label for="sandboxEmailInput">WORK EMAIL</label>
+              <input
+                type="email"
+                id="sandboxEmailInput"
+                data-testid="email-input"
+                placeholder="qa.lead@acme.dev"
+                value="qa.lead@acme.dev"
+              >
+            </div>
+            <div class="form-row">
+              <label for="sandboxPasswordInput">PASSWORD</label>
+              <input
+                type="password"
+                id="sandboxPasswordInput"
+                name="stagingPassword"
+                placeholder="Enter staging password"
+                value="hunter2-qa"
+              >
+            </div>
+            <div class="form-actions">
+              <button type="submit" id="mui-849201" class="btn-orange">
+                Sign In to Staging
+              </button>
+              <button type="button" id="regenerateDynamicIdBtn" class="btn-outline">
+                SHUFFLE ID ↻
+              </button>
+            </div>
+          </form>
+        </article>
+
+        <!-- Challenge 2 -->
+        <article class="panel challenge-card">
+          <div class="challenge-head">
+            <span class="challenge-step">CHALLENGE 02</span>
+            <span class="tag-amber">PRESS [F] TO FREEZE</span>
+          </div>
+          <h3>CSS Hover-Only Disappearing Menu</h3>
+          <p class="challenge-tip">
+            1. Start Inspector &rarr; 2. Hover <strong>ACCOUNT ACTIONS ▾</strong> and an inner link &rarr; 3. Press <kbd>F</kbd> to lock target &rarr; 4. Copy via card or <kbd>R</kbd> / <kbd>P</kbd>.
+          </p>
+
+          <div class="sandbox-box hover-demo-area">
+            <div class="hover-dropdown">
+              <button type="button" class="hover-trigger" aria-haspopup="true">
+                ACCOUNT ACTIONS (HOVER ME) ▾
+              </button>
+              <div class="hover-menu" role="menu">
+                <a href="#api-keys" role="menuitem" data-testid="menu-api-tokens" class="hover-menu-item">
+                  Manage API Tokens
+                </a>
+                <a href="#audit-log" role="menuitem" data-testid="menu-audit-logs" class="hover-menu-item">
+                  Security Audit Logs
+                </a>
+                <a href="#webhooks" role="menuitem" data-testid="menu-webhooks" class="hover-menu-item">
+                  Configure Webhooks
+                </a>
+              </div>
+            </div>
+            <p class="micro-note">
+              Pure CSS <code>:hover</code> menus vanish on mouse-out unless frozen with <kbd>F</kbd>.
+            </p>
+          </div>
+        </article>
+
+        <!-- Challenge 3 -->
+        <article class="panel challenge-card">
+          <div class="challenge-head">
+            <span class="challenge-step">CHALLENGE 03</span>
+            <span class="tag-green">LIVE UNIQUENESS</span>
+          </div>
+          <h3>Ambiguous vs. Uniquely Anchored Elements</h3>
+          <p class="challenge-tip">
+            Hover the first two <strong>Add to Cart</strong> buttons (<span class="text-amber">1 OF 3 / 2 OF 3 AMBER</span>) vs. the 3rd card (<span class="text-green">1 OF 1 GREEN</span> anchored via <code>data-testid="pro-tier-card"</code>).
+          </p>
+
+          <div class="sandbox-box product-trio">
+            <div class="mini-product">
+              <span class="prod-title">BASIC</span>
+              <span class="prod-sub">UNANCHORED</span>
+              <button type="button" class="btn-outline cart-demo-btn">Add to Cart</button>
+            </div>
+            <div class="mini-product">
+              <span class="prod-title">TEAM</span>
+              <span class="prod-sub">UNANCHORED</span>
+              <button type="button" class="btn-outline cart-demo-btn">Add to Cart</button>
+            </div>
+            <div class="mini-product is-anchored" data-testid="pro-tier-card">
+              <span class="prod-title">PRO ★</span>
+              <span class="prod-sub">DATA-TESTID</span>
+              <button type="button" class="btn-outline cart-demo-btn">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Challenge 4 -->
+        <article class="panel challenge-card">
+          <div class="challenge-head">
+            <span class="challenge-step">CHALLENGE 04</span>
+            <span class="tag-amber">SHADOW DOM &amp; IFRAME</span>
+          </div>
+          <h3>Automatic Context Warning Detection</h3>
+          <p class="challenge-tip">
+            Inspect the encapsulated Web Component button on the left and the embedded <code>&lt;iframe&gt;</code> controls on the right to trigger live context warnings.
+          </p>
+
+          <div class="sandbox-box context-split">
+            <div id="shadowHostDemo" class="shadow-host-slot"></div>
+            <iframe
+              id="playgroundDemoIframe"
+              src="demo-frame.html"
+              title="Same-Origin Demo Frame"
+              class="demo-iframe"
+            ></iframe>
+          </div>
+        </article>
+      </div>
+
+      <!-- Live Clipboard Paste-Check Box -->
+      <div class="panel paste-check-panel">
+        <div class="paste-header">
+          <div>
+            <span class="eyebrow">CLIPBOARD VERIFICATION</span>
+            <h3>LIVE PASTE-CHECK SANDBOX</h3>
+          </div>
+          <div class="paste-actions">
+            <span id="lastCopiedHint" class="last-copied-pill">AWAITING COPY...</span>
+            <button type="button" id="clearPasteBoxBtn" class="btn-outline">CLEAR</button>
+          </div>
+        </div>
+        <textarea
+          id="pasteVerifyTextarea"
+          class="paste-textarea"
+          rows="2"
+          placeholder="Click here and press Ctrl+V (Cmd+V) to verify your copied Selenium or Playwright locator..."
+          spellcheck="false"
+        ></textarea>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: DETAILED REFERENCE MANUAL
+         ========================================================= -->
+    <section id="reference" class="section-block">
+      <div class="section-heading">
+        <span class="eyebrow">04 / ARCHITECTURE &amp; USAGE</span>
+        <h2 class="section-title">DETAILED REFERENCE MANUAL</h2>
+      </div>
+
+      <div class="manual-grid">
+        <div class="panel manual-card">
+          <h3>01. RELATIVE XPATH VS. ABSOLUTE VS. PLAYWRIGHT</h3>
+          <ul class="manual-list">
+            <li>
+              <strong>Smart Relative XPath:</strong> Anchors to high-signal attributes (<code>@data-testid</code>, stable <code>@id</code>, <code>@name</code>, <code>@aria-label</code>, or <code>normalize-space(.)</code>) and climbs to unique ancestors when needed.
+            </li>
+            <li>
+              <strong>Playwright User-Facing Locators:</strong> Follows official priority (<code>getByTestId</code> &rarr; <code>getByRole</code> &rarr; <code>getByLabel</code> &rarr; <code>getByPlaceholder</code> &rarr; <code>getByText</code>) and auto-pierces open Shadow DOM roots.
+            </li>
+            <li>
+              <strong>Absolute XPath:</strong> Full <code>/html/body/...</code> hierarchy for structural DOM audits.
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel manual-card">
+          <h3>02. CUSTOM ATTRIBUTE PRIORITY</h3>
+          <p>
+            Default priority order: <code>data-testid, data-cy, data-qa, data-test</code>.
+          </p>
+          <p>
+            To prioritize custom enterprise attributes (such as <code>data-automation-id</code> or <code>data-qa-hook</code>), open the toolbar popup and update <strong>Custom Attribute Priority</strong>. All open tabs sync instantaneously.
+          </p>
+        </div>
+
+        <div class="panel manual-card">
+          <h3>03. BLOCKED RIGHT-CLICK, SHADOW DOM &amp; IFRAMES</h3>
+          <ul class="manual-list">
+            <li>
+              <strong>Blocked Context Menus:</strong> When web apps disable right-click, toggle <strong>Inspector Mode</strong> (<kbd class="js-shortcut-label">Alt+Shift+X</kbd>) to intercept events in the capture phase.
+            </li>
+            <li>
+              <strong><code>⚠ IFRAME</code> Context:</strong> Switch frame first via <code>page.frameLocator(...)</code> in Playwright or <code>driver.switch_to.frame(...)</code> in Selenium.
+            </li>
+            <li>
+              <strong><code>⚠ SHADOW DOM</code> Context:</strong> Use Playwright locators or Selenium 4 <code>host.shadow_root.find_element(By.CSS_SELECTOR, ...)</code>.
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel manual-card">
+          <h3>04. CHROME RESTRICTIONS &amp; GLOBAL SHORTCUTS</h3>
+          <p>
+            Browser security policy prohibits extensions from running on internal <code>chrome://</code> pages and the Chrome Web Store. Test on standard web apps or this Playground.
+          </p>
+          <div class="shortcuts-url-box">
+            <span>CUSTOMIZE SHORTCUT:</span>
+            <code>chrome://extensions/shortcuts</code>
+            <button type="button" id="copyShortcutsUrlBtn" class="btn-outline">COPY URL</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>■ XPATH SELECTOR PRO • MANIFEST V3</span>
+      <span>ZERO TELEMETRY • ZERO EXTERNAL DEPENDENCIES • CHROME 88+</span>
+    </div>
+  </footer>
+
+  <!-- Explicitly load content engine & inspector so Playground works inside chrome-extension:// -->
+  <script src="../content/locatorEngine.js"></script>
+  <script src="../content/content.js"></script>
+  <script src="welcome.js"></script>
+</body>
+</html>
